@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Listing Presentation — Lisa Sinopoli, Broker | RE/MAX Hallmark Ltd.</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="%23C8202F"/><text x="32" y="44" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle">LS</text></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#C8202F;
+    --red-dark:#A31A26;
+    --black:#1B1B1B;
+    --gray:#5A5A5A;
+    --light:#F7F6F4;
+    --white:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Montserrat',-apple-system,'Helvetica Neue',Arial,sans-serif;color:var(--black);background:var(--white);line-height:1.7;font-size:17px;}
+  section{padding:90px 24px;}
+  .wrap{max-width:880px;margin:0 auto;}
+  .alt{background:var(--light);}
+
+  /* Logo lockup */
+  .logo{display:inline-block;text-align:center;}
+  .logo .top{font-size:15px;letter-spacing:.45em;color:var(--red);font-weight:500;margin-bottom:10px;text-transform:uppercase;padding-left:.45em;}
+  .logo .box{background:var(--red);color:var(--white);font-weight:600;font-size:34px;letter-spacing:.28em;padding:14px 34px 14px calc(34px + .28em);border:1px solid var(--red);outline:1.5px solid var(--white);outline-offset:-6px;text-transform:uppercase;}
+  .logo .bottom{font-size:14px;letter-spacing:.45em;color:var(--red);font-weight:500;margin-top:10px;text-transform:uppercase;padding-left:.45em;}
+  .logo.on-dark .top,.logo.on-dark .bottom{color:var(--white);}
+
+  /* Section headings */
+  .kicker{font-size:13px;letter-spacing:.35em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:14px;}
+  h2{font-size:38px;font-weight:700;letter-spacing:-.01em;line-height:1.2;margin-bottom:10px;}
+  .rule{width:56px;height:4px;background:var(--red);margin:22px 0 34px;}
+  h3{font-size:20px;font-weight:700;margin:34px 0 10px;}
+  p{margin-bottom:18px;color:var(--gray);}
+  p.lead{font-size:21px;font-weight:500;color:var(--black);line-height:1.55;}
+  strong{color:var(--black);}
+
+  ul.clean{list-style:none;margin:6px 0 20px;}
+  ul.clean li{padding:9px 0 9px 30px;position:relative;color:var(--gray);border-bottom:1px solid rgba(0,0,0,.06);}
+  ul.clean li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;background:var(--red);}
+  ul.clean li strong{color:var(--black);}
+
+  /* Cover */
+  .cover{min-height:96vh;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--white);padding:60px 24px;}
+  .cover .prepared{font-size:14px;letter-spacing:.35em;text-transform:uppercase;color:var(--gray);margin:52px 0 8px;font-weight:500;}
+  .cover h1{font-size:52px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:6px 0 4px;}
+  .cover .tagline{font-size:20px;font-weight:500;color:var(--red);margin-top:36px;font-style:normal;letter-spacing:.02em;}
+  .cover .contact-line{margin-top:44px;font-size:15px;color:var(--gray);letter-spacing:.05em;}
+  .cover .contact-line a{color:var(--black);text-decoration:none;font-weight:600;}
+
+  /* Stat band */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;background:rgba(0,0,0,.08);margin:36px 0;}
+  .stat{background:var(--white);padding:30px 20px;text-align:center;}
+  .alt .stat{background:var(--light);}
+  .stat .num{font-size:40px;font-weight:800;color:var(--red);line-height:1.1;}
+  .stat .lab{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin-top:8px;font-weight:600;}
+
+  /* Cards */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:30px 0;}
+  .card{background:var(--white);border-top:4px solid var(--red);padding:28px;box-shadow:0 2px 14px rgba(0,0,0,.06);}
+  .alt-card .card{background:var(--white);}
+  .card h4{font-size:17px;font-weight:700;margin-bottom:8px;}
+  .card p{font-size:15px;margin-bottom:0;}
+
+  /* Placeholder callout */
+  .placeholder{border:2px dashed var(--red);background:rgba(200,32,47,.04);padding:18px 22px;margin:26px 0;font-size:14px;color:var(--red-dark);font-weight:500;}
+  .placeholder::before{content:"⚑ TO ADD  ·  ";font-weight:700;letter-spacing:.08em;}
+
+  /* Steps */
+  .step{display:flex;gap:24px;margin-bottom:30px;align-items:flex-start;}
+  .step .n{flex:0 0 52px;height:52px;background:var(--red);color:var(--white);font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+  .step h4{font-size:18px;font-weight:700;margin-bottom:6px;}
+  .step p{margin-bottom:0;font-size:16px;}
+
+  /* Quotes */
+  .quote{background:var(--white);padding:32px 34px;margin-bottom:22px;border-left:5px solid var(--red);box-shadow:0 2px 12px rgba(0,0,0,.05);}
+  .quote p{font-size:16.5px;font-style:italic;color:var(--black);margin-bottom:14px;}
+  .quote cite{font-style:normal;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);}
+
+  /* Dark band sections */
+  .band{background:var(--black);color:var(--white);text-align:center;padding:70px 24px;}
+  .band p{color:rgba(255,255,255,.85);font-size:22px;font-weight:500;max-width:720px;margin:0 auto;}
+  .band .em{color:var(--white);font-weight:700;}
+
+  /* Closing */
+  .closing{background:var(--red);color:var(--white);text-align:center;padding:110px 24px;}
+  .closing h2{color:var(--white);font-size:44px;}
+  .closing p{color:rgba(255,255,255,.92);font-size:20px;}
+  .closing .contact{margin-top:44px;font-size:18px;line-height:2;}
+  .closing .contact a{color:var(--white);text-decoration:none;font-weight:700;}
+  .closing .tagline{margin-top:44px;font-size:22px;font-weight:600;letter-spacing:.03em;}
+  .closing .phone{font-size:34px;font-weight:800;letter-spacing:.03em;display:block;margin-top:10px;}
+
+  /* Headshot */
+  .about-grid{display:grid;grid-template-columns:280px 1fr;gap:50px;align-items:start;}
+  .headshot{width:100%;height:auto;display:block;border:6px solid var(--white);box-shadow:0 6px 24px rgba(0,0,0,.15);}
+  .headshot-frame{position:relative;}
+  .headshot-frame::after{content:"";position:absolute;top:14px;left:14px;right:-14px;bottom:-14px;border:3px solid var(--red);z-index:-1;}
+
+  /* Photos */
+  .photo-strip{width:100%;height:340px;object-fit:cover;display:block;}
+  .photo-full{width:100%;height:380px;object-fit:cover;display:block;margin:36px 0 8px;box-shadow:0 4px 20px rgba(0,0,0,.12);}
+  .photo-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:34px 0 8px;}
+  .photo-grid img{width:100%;height:200px;object-fit:cover;display:block;box-shadow:0 3px 14px rgba(0,0,0,.1);}
+  .photo-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:40px 0 8px;}
+  .photo-duo img{width:100%;height:240px;object-fit:cover;display:block;box-shadow:0 3px 14px rgba(0,0,0,.1);}
+  .photo-cap{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);font-weight:600;margin-bottom:24px;text-align:center;}
+  @media(max-width:760px){
+    .photo-grid{grid-template-columns:1fr;}
+    .photo-grid img,.photo-duo img{height:200px;}
+    .photo-duo{grid-template-columns:1fr;}
+    .photo-full,.photo-strip{height:240px;}
+  }
+
+  footer{background:var(--black);color:rgba(255,255,255,.7);text-align:center;padding:28px 24px;font-size:13px;letter-spacing:.08em;}
+  footer a{color:var(--white);text-decoration:none;}
+
+  @media(max-width:760px){
+    h2{font-size:30px;}
+    .cover h1{font-size:36px;}
+    .cards{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .about-grid .headshot-frame{max-width:280px;}
+    section{padding:64px 20px;}
+  }
+  @media print{
+    section{padding:44px 24px;page-break-inside:avoid;}
+    .cover{min-height:auto;padding:80px 24px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<section class="cover">
+  <div>
+    <div class="logo">
+      <div class="top">Lisa</div>
+      <div class="box">Sinopoli</div>
+      <div class="bottom">Broker</div>
+    </div>
+    <div class="prepared">Listing Presentation</div>
+    <p style="color:var(--gray);font-size:16px;margin:0;">Prepared exclusively for you</p>
+    <h1>Lisa Sinopoli</h1>
+    <p style="color:var(--gray);font-size:17px;font-weight:500;margin:0;">Broker &nbsp;|&nbsp; RE/MAX Hallmark Ltd.</p>
+    <div class="tagline">Your friend. Your neighbour. Your realtor.</div>
+    <div class="contact-line">
+      <a href="tel:4165507555">(416) 550-7555</a> &nbsp;·&nbsp;
+      <a href="mailto:lisa@lisasinopoli.com">lisa@lisasinopoli.com</a> &nbsp;·&nbsp;
+      <a href="https://www.lisasinopoli.com">www.LISASINOPOLI.com</a>
+    </div>
+  </div>
+</section>
+
+<img class="photo-strip" style="filter:brightness(.72) saturate(1.15) contrast(1.05);" src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1600&q=80" alt="Handing over the keys">
+
+<!-- ============ 1. ABOUT ME ============ -->
+<section class="alt" id="about">
+  <div class="wrap">
+    <div class="kicker">01 — About Me</div>
+    <h2>34 Years. Full-Time. Every Single Year.</h2>
+    <div class="rule"></div>
+    <div class="about-grid">
+      <div class="headshot-frame">
+        <img class="headshot" src="https://lisasinopoli.com/wp-content/uploads/2025/03/47-lisa-sinopoli-579x1030.jpg" alt="Lisa Sinopoli, Broker">
+      </div>
+      <div>
+        <p class="lead">I serve Vaughan, the GTA, and Toronto — and I've built this career one relationship at a time.</p>
+        <p>When you work with me, you know from the moment we meet that I'm a <strong>full-service realtor</strong>. Not everyone truly does it. I do. For every client.</p>
+        <p>People know the difference right away. It's not something I say — it's something they feel. <strong>The calls get answered. The updates come without being asked. The details get handled. Every time.</strong></p>
+        <p>I don't look at this as a job. I never have. I love what I do. I'd rather be doing this than anything else, and that shows up in how I show up for you. It's not work when you're passionate about it — it's gratifying.</p>
+        <p>When you hire me, you get me. <strong>Not an assistant. Not a team member. Me — from start to finish.</strong></p>
+        <p>This is a real people business. And I'm glad I get to be a part of it.</p>
+      </div>
+    </div>
+    <div class="photo-duo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Vaughan_Metropolitan_Centre_Skyline%2C_August_7_2025.jpg/1600px-Vaughan_Metropolitan_Centre_Skyline%2C_August_7_2025.jpg" alt="Vaughan Metropolitan Centre skyline" onerror="this.onerror=null;this.src='https://lisasinopoli.com/wp-content/uploads/2026/03/aerial-woodbridge-suburb-lake-fall.jpg';">
+      <img src="https://images.unsplash.com/photo-1517090504586-fde19ea6066f?w=1600&q=80" alt="Toronto skyline with CN Tower">
+    </div>
+    <div class="photo-cap">The communities I serve — Vaughan, the GTA &amp; Toronto</div>
+  </div>
+</section>
+
+<!-- ============ 2. WHY RE/MAX ============ -->
+<section id="remax">
+  <div class="wrap">
+    <div class="kicker">02 — Why RE/MAX</div>
+    <h2>The Most Recognized Name in Real Estate</h2>
+    <div class="rule"></div>
+    <p>When it comes to choosing a brand to help you sell your home, look no further. RE/MAX is synonymous with professional. <strong>RE/MAX agents close more real estate deals on average than anyone in the world.</strong></p>
+    <div class="stats">
+      <div class="stat"><div class="num">120+</div><div class="lab">Countries</div></div>
+      <div class="stat"><div class="num">145K+</div><div class="lab">Realtors in Network</div></div>
+      <div class="stat"><div class="num">40+</div><div class="lab">Listing Languages</div></div>
+      <div class="stat"><div class="num">#1</div><div class="lab">Brand Awareness</div></div>
+    </div>
+    <h3>Global Presence for Local Results</h3>
+    <p>To maximize your financial outcome, it pays to have global visibility. RE/MAX has offices in 115+ countries and a website that translates your listing into 40+ languages and nearly 50 currencies.</p>
+    <h3>Brand Awareness</h3>
+    <p>The red, white and blue lawn sign and the RE/MAX Balloon are recognized around the world. In the US and Canada, RE/MAX is <strong>#1 in unaided brand awareness</strong> among real estate franchises.</p>
+    <p>Over 90% of consumers search online to find their home — your listing is where buyers are looking. <strong>More exposure. More buyers. Better results.</strong></p>
+    <h3>Canada's Most Trusted Name in Real Estate</h3>
+    <ul class="clean">
+      <li><strong>Voted Most Trusted Real Estate Agency brand</strong> by Canadian shoppers — BrandSpark® Canadian Trust Study, seven times including 2021–2025</li>
+      <li><strong>145,000+ agents in nearly 9,000 offices</strong> across 120+ countries and territories</li>
+      <li><strong>Nobody in the world sells more real estate than RE/MAX</strong>, as measured by residential transaction sides</li>
+      <li><strong>Growing in Canada</strong> — in 2026, RE/MAX Canada welcomed its largest brokerage conversion in history: 17 offices and 1,200+ agents joined the network in Ontario alone</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 3. WHY RE/MAX HALLMARK ============ -->
+<section class="alt" id="hallmark">
+  <div class="wrap">
+    <div class="kicker">03 — Why RE/MAX Hallmark</div>
+    <h2>The #1 Brokerage in Ontario</h2>
+    <div class="rule"></div>
+    <p class="lead">RE/MAX Hallmark isn't just any brokerage. It's the #1 Brokerage in Ontario for number of units sold.</p>
+    <p>That's not a small distinction — it means more resources, more reach, and more results for you.</p>
+    <div class="cards alt-card">
+      <div class="card"><h4>#1 in Ontario</h4><p>The top brokerage in the province for number of units sold — we list more properties than our competitors.</p></div>
+      <div class="card"><h4>40+ Locations</h4><p>Offices across Ontario. Deep roots, wide reach.</p></div>
+      <div class="card"><h4>#1 CMN Contributor</h4><p>Leading contributor in support of SickKids Hospital.</p></div>
+      <div class="card"><h4>Community Committed</h4><p>University scholarships for first-year students and ongoing support for local communities.</p></div>
+    </div>
+    <h3>The Biggest, With the Deepest Commitment</h3>
+    <ul class="clean">
+      <li><strong>#1 RE/MAX brokerage in the world</strong> — the top RE/MAX brokerage in the entire global network, and the largest group of real estate professionals in Canada</li>
+      <li><strong>2,000+ REALTORS®</strong> across 40+ offices — when your home lists with Hallmark, thousands of agents and their buyers see it</li>
+      <li><strong>$2 million+ raised for SickKids</strong> — a top-3 Children's Miracle Network contributor among all RE/MAX organizations worldwide, supporting Toronto's Hospital for Sick Children</li>
+      <li><strong>Full brokerage infrastructure behind every listing</strong> — deal administration, marketing resources, and management support at every one of those offices</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 4. AWARDS & CERTIFICATIONS ============ -->
+<section id="awards">
+  <div class="wrap">
+    <div class="kicker">04 — Awards &amp; Certifications</div>
+    <h2>What 34+ Years Looks Like on Paper</h2>
+    <div class="rule"></div>
+    <p>34+ years in this business. Here's what that looks like on paper — though the relationships I've built along the way mean even more.</p>
+    <h3>RE/MAX Awards</h3>
+    <ul class="clean">
+      <li><strong>RE/MAX Hall of Fame</strong> — 2017</li>
+      <li><strong>#2 Individual Agent, Richmond Hill</strong> — 2016</li>
+      <li><strong>#3 Individual Agent, Richmond Hill</strong> — 2020</li>
+      <li><strong>RE/MAX Platinum Club</strong> Award Member</li>
+    </ul>
+    <h3>Certified Professional Consultant on Aging<sup>®</sup> (CPCA)</h3>
+    <p>This is a designation I chose to pursue — not because I had to, but because I wanted to. Over the course of a long career, I've worked with clients at every stage of life: first-time buyers, growing families, people downsizing after decades in their home, and families navigating estate sales.</p>
+    <p>The CPCA gives me specialized knowledge and tools to show up better for clients going through major life transitions. It means I understand the emotional and practical weight of those moments — <strong>and I know how to guide people through them with care.</strong></p>
+  </div>
+</section>
+
+<div class="band">
+  <p>"No two homes are the same. So <span class="em">no two marketing plans</span> are the same either."</p>
+</div>
+
+<!-- ============ 5. MARKETING STRATEGY ============ -->
+<section class="alt" id="marketing">
+  <div class="wrap">
+    <div class="kicker">05 — My Marketing Strategy</div>
+    <h2>A Plan Built Around Your Home</h2>
+    <div class="rule"></div>
+    <p>Before anything goes to market, I look at your specific situation. Some sellers can prep more, others can't — and I work with what's real, not what's ideal. Whatever services will increase your home's value, I'll present them. But <strong>every decision is made with your return in mind.</strong></p>
+    <div class="photo-grid">
+      <img src="https://lisasinopoli.com/wp-content/uploads/2025/05/023_024TT99.jpg" alt="Living room — 60 Wardlaw Place, Woodbridge">
+      <img src="https://lisasinopoli.com/wp-content/uploads/2024/11/010_010TT059.jpg" alt="Living room from a Lisa Sinopoli listing">
+      <img src="https://lisasinopoli.com/wp-content/uploads/2025/09/Master-Bedroom-1.png" alt="Primary bedroom — 266 Napa Valley Ave">
+    </div>
+    <div class="photo-cap">Professional photography from my recent listings</div>
+    <h3>Your Network + Mine</h3>
+    <p>My sphere of contacts, your social circle, and my professional network all become part of your listing's exposure. Real estate still runs on relationships — and mine run deep.</p>
+    <div class="cards alt-card">
+      <div class="card"><h4>Digital &amp; Paid Advertising</h4><p>Instagram and Facebook posts, Reels, and paid ads. YouTube listing videos proven to drive thousands of views. Google Ads targeting buyers actively searching in your area. Email campaigns to my database.</p></div>
+      <div class="card"><h4>Professional Presentation</h4><p>Professional photography and video — because first impressions happen online. 3D virtual tours, floorplans, and clean, shareable digital feature sheets.</p></div>
+      <div class="card"><h4>Open Houses — Strategically</h4><p>I run them. They're not right for every home, but when they make sense, we use them strategically — presented as an option, never a given, and always designed to bring the right people through the door.</p></div>
+      <div class="card"><h4>Relationship-Driven Exposure</h4><p>Personal outreach to my sphere, your circle, and a professional network built over 34 years.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. MARKET STATS & PRICING ============ -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="kicker">06 — Market Stats &amp; Pricing</div>
+    <h2>Pricing It Right Is Everything</h2>
+    <div class="rule"></div>
+    <img class="photo-full" style="margin-top:0;" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1600&q=80" alt="Suburban family home">
+    <div class="photo-cap">Positioned right from day one</div>
+    <p class="lead">The first two weeks on market attract the most attention.</p>
+    <p>If a home isn't positioned properly in that window, we lose momentum. Buyers notice. Days on market tells a story, and you don't want it telling the wrong one.</p>
+    <h3>How I Determine the Right Price</h3>
+    <p>I run a full CMA — a Comparative Market Analysis. I look at comparable homes that have recently sold, are currently active, and have expired. But I don't just look at addresses:</p>
+    <ul class="clean">
+      <li>Land value and lot size</li>
+      <li>Construction quality and age</li>
+      <li>Interior finishes and updates</li>
+      <li>What the market is actually absorbing right now</li>
+    </ul>
+    <p>When there's nothing that matches exactly, I compare across variables and make informed adjustments. I know the difference between a home that sold at $1.2M because of its land value versus one that sold because of its finishes. <strong>That nuance is what gets you the right number.</strong></p>
+  </div>
+</section>
+
+<!-- ============ 7. NEGOTIATION STRATEGY ============ -->
+<section class="alt" id="negotiation">
+  <div class="wrap">
+    <div class="kicker">07 — Negotiation Strategy</div>
+    <h2>What Negotiating in This Market Actually Looks Like</h2>
+    <div class="rule"></div>
+    <p>When an offer comes in, <strong>I call you immediately.</strong> We go over the comparables together. We look at what's recently sold and what it tells us. Then we decide — together — how to respond.</p>
+    <h3>Why Experience Matters More Than Ever</h3>
+    <p>This isn't the market of the last decade. For ten years, buyers were overbidding on everything. Agents didn't need to work hard — the market did it for them. <strong>That era is over.</strong></p>
+    <p>What it takes now is real skill: the ability to demonstrate your home's value, hold a position, and advocate hard for your outcome. You need someone who can show a buyer why this home is worth what you're asking — <strong>with merit, with data, with conviction.</strong></p>
+    <p>I've done that across every market condition. In person across a table. Over fax, by email, by scan. And now through DocuSign without ever meeting the other side. I've seen it all — and I know how to navigate it.</p>
+  </div>
+</section>
+
+<!-- ============ 8. MY SUPPORT NETWORK ============ -->
+<section id="network">
+  <div class="wrap">
+    <div class="kicker">08 — My Support Network</div>
+    <h2>You Get Me — Backed by a Network I Trust</h2>
+    <div class="rule"></div>
+    <p>When you hire me, you get me — solo. No handoffs. No one else handling your file. Just me, from first call to closing. That's the model, and it's intentional.</p>
+    <p>But I don't work in isolation. Over 34 years, I've built a referral network I trust completely — for everything you need, before, during, and after your sale:</p>
+    <ul class="clean">
+      <li>Mortgage specialists</li>
+      <li>Real estate lawyers</li>
+      <li>Home inspectors</li>
+      <li>Professional stagers</li>
+      <li>Photographers and videographers</li>
+      <li>Cleaners and movers</li>
+      <li>Contractors and tradespeople</li>
+    </ul>
+    <p><strong>You don't need to find anyone. I've already done that work.</strong> Every person I refer has earned that referral — I won't put my name behind someone I haven't worked with and trusted.</p>
+    <h3>And Behind Me — RE/MAX Hallmark</h3>
+    <p>Working solo doesn't mean working alone. As a Hallmark broker, your listing gets the weight of the #1 brokerage in Ontario behind it:</p>
+    <ul class="clean">
+      <li><strong>2,000+ Hallmark agents across 40+ offices</strong> — your listing gets shared inside the network, often before it even hits MLS</li>
+      <li><strong>In-house deal administration</strong> — dedicated staff process the paperwork and track every deadline from offer to closing, so nothing falls through the cracks</li>
+      <li><strong>Full marketing support</strong> — professional design resources for feature sheets, signage, and social campaigns, all in the brand buyers recognize</li>
+      <li><strong>Global listing syndication</strong> — automatic exposure on remax.ca and global.remax.com, translated into 40+ languages for international buyers</li>
+      <li><strong>Legal and compliance backup</strong> — brokerage management reviews the complicated situations, so your transaction is protected at every step</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 9. CASE STUDIES ============ -->
+<section class="alt" id="cases">
+  <div class="wrap">
+    <div class="kicker">09 — Case Studies</div>
+    <h2>Real Results, Real Clients, Real Situations</h2>
+    <div class="rule"></div>
+    <p>Here's what working with me looks like in practice.</p>
+    <h3>Jane Street Condo — Tough Condo Market Win</h3>
+    <p>This one was not easy. The condo market along Jane Street was struggling — a glut of inventory, cautious buyers, and units sitting longer than sellers expected. It was a market where a lot of agents were accepting low-ball offers just to get a deal done.</p>
+    <p>I came in with a clear strategy: price it honestly to reflect the real market, market it with the same energy I'd bring to a $3 million home, and work my network hard. Professional photography. Targeted digital advertising. Personal outreach to my sphere. We positioned the unit around what it actually offered — not wishful thinking, but real value, presented well.</p>
+    <p><strong>The result:</strong> we found a serious, qualified buyer, negotiated a clean deal, and closed it. In a market where others were cutting prices and hoping for the best, we got our client out with dignity and a fair result.</p>
+    <p><strong>That's what experience looks like in a down market.</strong></p>
+    <img class="photo-full" src="https://lisasinopoli.com/wp-content/uploads/2025/08/002_002TT052.jpg" alt="SOLD — 69 Breadner Drive, Etobicoke">
+    <div class="photo-cap">SOLD — 69 Breadner Drive, Etobicoke</div>
+  </div>
+</section>
+
+<!-- ============ 10. GETTING YOUR HOME READY ============ -->
+<section id="ready">
+  <div class="wrap">
+    <div class="kicker">10 — Getting Your Home Ready</div>
+    <h2>The Step Where I'll Be Most Honest With You</h2>
+    <div class="rule"></div>
+    <p>Getting your home ready for market is ultimately up to you as the seller. My job is to guide you — to tell you what needs to happen to maximize your return and what you can let go. Not every home needs the same work, and <strong>I'm not going to tell you to spend $20,000 staging a home where the numbers don't support it.</strong></p>
+    <div style="margin-top:40px;">
+      <div class="step"><div class="n">1</div><div><h4>The Walkthrough</h4><p>We go through the home together. I give you a real assessment — what to address, what to prioritize, and what doesn't matter to buyers in this market.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h4>Prep &amp; Staging</h4><p>Decluttering, repairs, touch-up painting, professional cleaning, staging. I have trusted contacts for every part of this. We figure out what your home needs — and we do that, nothing more.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h4>Photography &amp; Video</h4><p>Non-negotiable. How your home looks online determines how many people walk through the door. We don't list until the photos are done right.</p></div></div>
+      <div class="step"><div class="n">4</div><div><h4>List &amp; Market</h4><p>Once everything is in place, we list. And we market around the best version of your home — client-specific, situation-specific, always with your best outcome in mind.</p></div></div>
+    </div>
+    <div class="photo-duo">
+      <img src="https://lisasinopoli.com/wp-content/uploads/2026/05/001_2.jpg" alt="Staged condo interior — 702-7895 Jane Street, Vaughan">
+      <img src="https://lisasinopoli.com/wp-content/uploads/2025/05/022_023TT99.jpg" alt="Staged home — 60 Wardlaw Place, Woodbridge">
+    </div>
+    <div class="photo-cap">Staged &amp; brought to market — 702-7895 Jane St, Vaughan &amp; 60 Wardlaw Pl, Woodbridge</div>
+  </div>
+</section>
+
+<!-- ============ 11. TESTIMONIALS ============ -->
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <div class="kicker">11 — What My Clients Say</div>
+    <h2>34 Years of Clients. A Few of Their Words.</h2>
+    <div class="rule"></div>
+    <div class="quote"><p>"From the start to finish, Lisa delivered professional, reliable and timely service. She was always available when needed. Very helpful all along the listing and prep stages of the selling process."</p><cite>— Cosimo Racco</cite></div>
+    <div class="quote"><p>"About Lisa, I give 10 stars, not 5. My experience beat all and any expectations that I had. My experience during my home sale was smooth and stress free. Thank you for going above and beyond to ensure I had my house sold for a great price, in such a short amount of time."</p><cite>— Karen Hague</cite></div>
+    <div class="quote"><p>"Lisa was there every step of the way. She did an incredible amount of research about the area and provided data to back up her recommendations. Lisa was available for home tours and always got back to you promptly. She always made you feel you were important."</p><cite>— Tina Lacivita</cite></div>
+    <div class="quote"><p>"Nothing but rave reviews for Lisa! Excellent — responsive as if you are her only client! Friendly and professional. Thanks for helping us sell and also buy our new house!"</p><cite>— Steve Beale</cite></div>
+    <div class="quote"><p>"Lisa was a pleasure to work with. Very professional, engaging and diligent. She is not one of the realtors who disappears after the transaction is completed. She follows up post the transaction to ensure things are okay. She goes above and beyond to ensure everything is taken care of."</p><cite>— Pranav Khodifad</cite></div>
+    <div class="quote"><p>"Lisa's unique blend of professionalism and personal touch sets her apart. She knows the business of real estate inside and out and will work hard to make sure you are happy. 5 stars all the way."</p><cite>— Dana Goldstein</cite></div>
+    <p style="text-align:center;margin-top:30px;font-size:15px;">See all reviews on <strong>Google</strong></p>
+  </div>
+</section>
+
+<!-- ============ 12. CLOSING ============ -->
+<section class="closing" id="contact">
+  <div class="wrap">
+    <div class="logo on-dark" style="margin-bottom:50px;">
+      <div class="top">Lisa</div>
+      <div class="box" style="background:var(--white);color:var(--red);border-color:var(--white);outline-color:var(--red);">Sinopoli</div>
+      <div class="bottom">Broker</div>
+    </div>
+    <div class="kicker" style="color:rgba(255,255,255,.85);">Next Steps</div>
+    <h2>Ready to Get Started?</h2>
+    <p style="margin-top:14px;">I'd love to sit down with you.</p>
+    <div class="tagline">Your friend. Your neighbour. Your realtor.</div>
+  </div>
+</section>
+
+<footer>
+  LISA SINOPOLI &nbsp;|&nbsp; RE/MAX Hallmark Ltd., Broker &nbsp;|&nbsp; (416) 550-7555 &nbsp;|&nbsp; <a href="mailto:lisa@lisasinopoli.com">lisa@lisasinopoli.com</a> &nbsp;|&nbsp; <a href="https://www.lisasinopoli.com">www.LISASINOPOLI.com</a>
+</footer>
+
+</body>
+</html>
